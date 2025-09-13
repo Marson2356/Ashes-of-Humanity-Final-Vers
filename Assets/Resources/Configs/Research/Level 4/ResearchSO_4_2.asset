@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44f8606c7eda0d24f888d72a1cd2b5e8, type: 3}
+  m_Name: ResearchSO_4_2
+  m_EditorClassIdentifier: 
+  Icon: {fileID: 21300000, guid: 97bee2806e4ca4841958a0615fd34b5e, type: 3}
+  ResearcName: Vulnerability Detection
+  Description: Identifies weak points in the virus, preparing for medicine creation.
+  NideSkillPoint: 10
+  ResearchName: 6
+  NideResearch: 05000000

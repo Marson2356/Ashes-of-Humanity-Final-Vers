@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f14a93bb433348b1a107ec13f2ffa719, type: 3}
+  m_Name: ShieldCooldown 4
+  m_EditorClassIdentifier: 
+  icon: {fileID: 21300000, guid: f9d907c64aa09fd4dba4d5190246fb48, type: 3}
+  _skillName: Shield Cooldown IV
+  description: Advanced tech ensures rapid recovery.
+  _nameSkill: 3
+  _skillLevel: 4
+  _NideSkills:
+  - _discovererSkillLevel: 3
+    _discovererNameSkill: 1
+  requiredResources: []

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00754d9c5cf040db9c689f37d199a32c, type: 3}
+  m_Name: Farm
+  m_EditorClassIdentifier: 
+  structureName: Farm
+  description: Generates food
+  prefab: {fileID: 5774579185465128561, guid: 969238fdf61cfdc4baee05881e54811b, type: 3}
+  health: 250
+  sprite: {fileID: 21300000, guid: 77b95c12ab1a2de48921dc419e63ec60, type: 3}
+  MaxWorkers: 0
+  priority: 2
+  isGenerativeStructure: 1
+  generationInterval: 5
+  cost:
+  - resourceType: 0
+    amount: 5
+  - resourceType: 1
+    amount: 15
+  outputResources:
+  - OutputResourceType: 4
+    OutputAmount: 1
+  inputResources:
+  - InputResourceType: 0
+    InputResourceAmount: 2
+  nideSkills:
+    _discovererSkillLevel: 0
+    _discovererNameSkill: 0

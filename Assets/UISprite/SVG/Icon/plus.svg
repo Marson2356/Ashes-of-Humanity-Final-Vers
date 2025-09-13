@@ -1,0 +1,4 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 229C0 217.954 8.95431 209 20 209H492C503.046 209 512 217.954 512 229V283C512 294.046 503.046 303 492 303H20C8.95431 303 0 294.046 0 283V229Z" fill="white"/>
+<rect x="303" width="512" height="94" rx="20" transform="rotate(90 303 0)" fill="white"/>
+</svg>

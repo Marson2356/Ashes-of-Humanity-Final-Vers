@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00754d9c5cf040db9c689f37d199a32c, type: 3}
+  m_Name: MatalMine
+  m_EditorClassIdentifier: 
+  structureName: Steel Mine
+  description: Generates steel
+  prefab: {fileID: 363065241496910809, guid: c349cbb2559cfb14e8aa86aa272e4aaf, type: 3}
+  health: 300
+  sprite: {fileID: 21300000, guid: 9e6d57ddb2a2b0b4f814277642777e15, type: 3}
+  MaxWorkers: 3
+  priority: 3
+  isGenerativeStructure: 1
+  generationInterval: 5
+  cost:
+  - resourceType: 0
+    amount: 5
+  - resourceType: 1
+    amount: 15
+  outputResources:
+  - OutputResourceType: 2
+    OutputAmount: 1
+  inputResources:
+  - InputResourceType: 0
+    InputResourceAmount: 5
+  nideSkills:
+    _discovererSkillLevel: 0
+    _discovererNameSkill: 0
